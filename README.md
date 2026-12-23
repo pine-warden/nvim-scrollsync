@@ -1,0 +1,1 @@
+Keeps two Neovim windows aligned in diff mode and emits tab-separated sync events. Timestamps use UTC from the environment.
